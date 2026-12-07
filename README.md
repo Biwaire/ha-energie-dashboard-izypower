@@ -84,6 +84,22 @@ Full-screen energy dashboard for Home Assistant, adapted for **Izypower Titan** 
 
 ## Droits d'utilisation
 
+## Licence
+
+© 2026 **tazzdel** et **Biwaire** · [CC BY-NC-SA 4.0](LICENSE) (code, images et textes)
+
+- ✅ **Utiliser, modifier et repartager** gratuitement.
+- ✍️ **Citer tazzdel et Biwaire**, avec un lien vers ce dépôt, et **indiquer ce que vous avez modifié**.
+- 🔁 Une version modifiée doit rester sous **la même licence** (CC BY-NC-SA 4.0).
+- 🚫 **Pas de revente** ni d'usage commercial, sous aucune forme.
+- Tableau de bord d'origine : **tazzdel** ([ha-energie-dashboard](https://github.com/tazzdel/ha-energie-dashboard)). Adaptation Izypower Titan : **Biwaire**, avec l'accord de tazzdel.
+- Les marques (Zendure, Izypower / Isypower…) restent à leurs propriétaires. Projet communautaire non officiel, gratuit et sans but lucratif, fait sur notre temps libre.
+- Aucune garantie : fourni tel quel, chacun l'utilise sous sa propre responsabilité.
+
+## Assistance
+
+Seule la **version officielle** de ce dépôt est suivie. Si vous avez modifié le code, vérifiez d'abord que le problème existe aussi avec la version officielle non modifiée avant de le signaler : les versions modifiées par d'autres ne sont pas prises en charge.
+
 Le dashboard d'origine est de **tazzdel** et n'est pas publié sous licence ouverte. Cette adaptation est partagée avec son accord écrit, à condition de **citer l'auteur d'origine avec le lien** vers son dépôt. Merci de ne pas la présenter comme votre propre travail. Pour tout autre usage (redistribution, modification publique), voyez avec l'auteur d'origine.
 
 Adaptation : Biwaire.
